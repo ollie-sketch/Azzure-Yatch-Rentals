@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azzura — Your Mediterranean, Your Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Azzura</a>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Destinations <span class="chevron">&#8964;</span></a>
+          <div class="dropdown">
+            <a href="#">Mediterranean</a>
+            <a href="#">Caribbean</a>
+            <a href="#">Adriatic</a>
+            <a href="#">Greek Islands</a>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Find a yacht <span class="chevron">&#8964;</span></a>
+          <div class="dropdown">
+            <a href="#">Motor Yachts</a>
+            <a href="#">Sailing Yachts</a>
+            <a href="#">Catamarans</a>
+            <a href="#">Superyachts</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="#" class="nav-link">About us</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Guides</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Language selector">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </button>
+        <a href="#" class="nav-signin">Sign In</a>
+        <a href="#" class="btn-enquire">Enquire</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80" alt="Mediterranean aerial view" class="hero-bg" />
+    <div class="hero-search-wrap">
+      <div class="search-bar">
+        <div class="search-field">
+          <label class="search-label">Where</label>
+          <input type="text" class="search-input" placeholder="Search Yacht Destinations" />
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <label class="search-label">When</label>
+          <input type="text" class="search-input" placeholder="Add Dates" />
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <label class="search-label">Who</label>
+          <input type="text" class="search-input" placeholder="Add guests" />
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <label class="search-label">Yacht Type</label>
+          <select class="search-select">
+            <option value="" disabled selected>Choose yacht</option>
+            <option>Motor Yacht</option>
+            <option>Sailing Yacht</option>
+            <option>Catamaran</option>
+            <option>Superyacht</option>
+          </select>
+        </div>
+        <button class="btn-search">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAGLINE -->
+  <section class="tagline-section">
+    <div class="tagline-inner">
+      <div class="tagline-left">
+        <a href="#" class="btn-book-call">Book a Call</a>
+      </div>
+      <div class="tagline-center">
+        <h1 class="tagline-text">Your Mediterranean,<br />Your Way.</h1>
+        <p class="tagline-sub">Handpicked private charters across the world's most beautiful waters</p>
+      </div>
+      <div class="tagline-right">
+        <button class="btn-price-range">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+          Price Range
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT: RECENT + POPULAR -->
+  <section class="content-section">
+    <div class="content-grid">
+
+      <!-- Recent Searches -->
+      <div class="recent-searches">
+        <h3 class="section-sub-title">Recent Searches</h3>
+        <ul class="recent-list">
+          <li class="recent-item">
+            <div class="recent-avatar recent-avatar--img">
+              <img src="https://flagcdn.com/w40/gr.png" alt="Greece" />
+            </div>
+            <div class="recent-info">
+              <span class="recent-dest">Santorini, Greece</span>
+              <span class="recent-meta">10–15 April · 4 Guests</span>
+            </div>
+          </li>
+          <li class="recent-item">
+            <div class="recent-avatar recent-avatar--letter">A</div>
+            <div class="recent-info">
+              <span class="recent-dest">Amalfi Coast</span>
+              <span class="recent-meta">28–31 July · 6 Guests</span>
+            </div>
+          </li>
+          <li class="recent-item">
+            <div class="recent-avatar recent-avatar--img">
+              <img src="https://flagcdn.com/w40/it.png" alt="Italy" />
+            </div>
+            <div class="recent-info">
+              <span class="recent-dest">Amalfi Coast, Italy</span>
+              <span class="recent-meta">03–08 April · 3 Guests</span>
+            </div>
+          </li>
+          <li class="recent-item">
+            <div class="recent-avatar recent-avatar--letter">A</div>
+            <div class="recent-info">
+              <span class="recent-dest">Amalfi Coast</span>
+              <span class="recent-meta">28–31 August · 8 Guests</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Popular Destinations -->
+      <div class="popular-destinations">
+        <h3 class="section-sub-title">Popular Destinations</h3>
+        <div class="dest-grid">
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=400&q=70" alt="Amalfi Coast" />
+            <span class="dest-name">Amalfi Coast, Italy</span>
+          </a>
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=400&q=70" alt="Santorini" />
+            <span class="dest-name">Santorini, Greece</span>
+          </a>
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1491166617655-0723a0027cda?w=400&q=70" alt="Nice" />
+            <span class="dest-name">Nice, France</span>
+          </a>
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=400&q=70" alt="Cape Town" />
+            <span class="dest-name">Cape Town, South Africa</span>
+          </a>
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=400&q=70" alt="Barcelona" />
+            <span class="dest-name">Barcelona, Spain</span>
+          </a>
+          <a href="#" class="dest-card">
+            <img src="https://images.unsplash.com/photo-1555990538-c4e8b0b0e9df?w=400&q=70" alt="Dubrovnik" />
+            <span class="dest-name">Dubrovnik, Croatia</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DISCOVER YACHTS -->
+  <section class="yachts-section">
+    <div class="yachts-header">
+      <div class="yachts-header-left">
+        <h2 class="section-title">Discover Yachts</h2>
+        <p class="yachts-sub">From the Amalfi Coast to the Dalmatian Islands<br />— find the vessel that matches your voyage.</p>
+      </div>
+      <div class="yachts-header-right">
+        <select class="filter-select" id="yachtFilter">
+          <option value="recommended">Recommended</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="newest">Newest</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="yachts-scroll-wrap">
+      <div class="yachts-scroll" id="yachtsScroll">
+
+        <div class="yacht-card" data-active="true">
+          <div class="yacht-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1605281317010-fe5ffe798166?w=600&q=75" alt="Luxury Motor Yacht" />
+            <button class="yacht-bookmark" aria-label="Bookmark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </button>
+            <span class="yacht-badge">Guests' Favourite</span>
+            <span class="yacht-avail">Available Monday to Friday</span>
+            <div class="yacht-dots">
+              <span class="dot dot--active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="yacht-card-body">
+            <div class="yacht-info">
+              <h4 class="yacht-name">Aurora Celeste</h4>
+              <span class="yacht-type">Motor Yacht · 24m</span>
+            </div>
+            <div class="yacht-price">
+              <span class="price-from">from</span>
+              <span class="price-amount">€4,200</span>
+              <span class="price-per">/day</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="yacht-card">
+          <div class="yacht-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=75" alt="Sailing Yacht" />
+            <button class="yacht-bookmark" aria-label="Bookmark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </button>
+            <div class="yacht-dots">
+              <span class="dot dot--active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="yacht-card-body">
+            <div class="yacht-info">
+              <h4 class="yacht-name">Mistral Blue</h4>
+              <span class="yacht-type">Sailing Yacht · 18m</span>
+            </div>
+            <div class="yacht-price">
+              <span class="price-from">from</span>
+              <span class="price-amount">€2,800</span>
+              <span class="price-per">/day</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="yacht-card">
+          <div class="yacht-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1566847438217-76e02a251ce8?w=600&q=75" alt="Catamaran" />
+            <button class="yacht-bookmark" aria-label="Bookmark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </button>
+            <span class="yacht-badge">New Listing</span>
+            <div class="yacht-dots">
+              <span class="dot dot--active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="yacht-card-body">
+            <div class="yacht-info">
+              <h4 class="yacht-name">Sol Levante</h4>
+              <span class="yacht-type">Catamaran · 15m</span>
+            </div>
+            <div class="yacht-price">
+              <span class="price-from">from</span>
+              <span class="price-amount">€1,950</span>
+              <span class="price-per">/day</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="yacht-card">
+          <div class="yacht-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1621277224630-81b8e3c3a5b0?w=600&q=75" alt="Superyacht" />
+            <button class="yacht-bookmark" aria-label="Bookmark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </button>
+            <div class="yacht-dots">
+              <span class="dot dot--active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          <div class="yacht-card-body">
+            <div class="yacht-info">
+              <h4 class="yacht-name">Bel Orizzonte</h4>
+              <span class="yacht-type">Superyacht · 40m</span>
+            </div>
+            <div class="yacht-price">
+              <span class="price-from">from</span>
+              <span class="price-amount">€12,500</span>
+              <span class="price-per">/day</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="scroll-btn scroll-btn--prev" id="scrollPrev" aria-label="Previous">&#8592;</button>
+      <button class="scroll-btn scroll-btn--next" id="scrollNext" aria-label="Next">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- THE AZZURA DIFFERENCE -->
+  <section class="difference-section">
+    <div class="difference-inner">
+      <div class="difference-left">
+        <h2 class="difference-title">The Azzura<br /><em>Difference</em></h2>
+
+        <ul class="accordion-list">
+          <li class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </span>
+              <span class="accordion-label">Private charters only</span>
+              <span class="accordion-chevron">&#8964;</span>
+            </button>
+            <div class="accordion-body">
+              <p>Every voyage on Azzura is exclusively yours. We never share vessels — your itinerary, your schedule, your crew, entirely private.</p>
+            </div>
+          </li>
+          <li class="accordion-item accordion-item--open">
+            <button class="accordion-btn" aria-expanded="true">
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="7" r="4"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg>
+              </span>
+              <span class="accordion-label">Vessel captains and crew</span>
+              <span class="accordion-chevron">&#8964;</span>
+            </button>
+            <div class="accordion-body">
+              <p>All captains are licensed, experienced professionals with deep knowledge of local waters. Your crew is vetted, discreet, and dedicated to your comfort.</p>
+            </div>
+          </li>
+          <li class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+              </span>
+              <span class="accordion-label">Flexible itineraries</span>
+              <span class="accordion-chevron">&#8964;</span>
+            </button>
+            <div class="accordion-body">
+              <p>Change course whenever you desire. Whether you want to discover hidden coves or spend an extra day in port — your itinerary is as fluid as the sea.</p>
+            </div>
+          </li>
+          <li class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span class="accordion-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.97-.97a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16"/></svg>
+              </span>
+              <span class="accordion-label">24/7 concierge support</span>
+              <span class="accordion-chevron">&#8964;</span>
+            </button>
+            <div class="accordion-body">
+              <p>Our shore-based concierge team is available around the clock — for restaurant reservations, provisioning requests, or any last-minute changes to your voyage.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="difference-right">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Dramatic coastal cliffs" class="difference-img" />
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p class="footer-copy">&copy; 2024 Azzura. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </nav>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
